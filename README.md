@@ -301,33 +301,9 @@ java-stock/
 ```java
 // 可考虑使用连接池如 HikariCP
 ```
-
-## 贡献指南
-
-1. Fork 项目
-2. 创建功能分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 创建Pull Request
-
 ## 许可证
 
 本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
-
-## 联系方式
-
-如有问题或建议，请通过以下方式联系:
-
-- 项目主页: [项目地址]
-- 问题反馈: [Issues页面]
-
-## 版本历史
-
-- **v1.0.0** (2024-06-11)
-  - 初始版本发布
-  - 完成基础CRUD功能
-  - 实现用户认证和库存管理
-
 ---
 
 **提示**: 本系统为教学和演示目的设计，实际生产使用前请进行充分测试和安全评估。
